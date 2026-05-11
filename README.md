@@ -1,6 +1,6 @@
-# 🚢 Titanic EDA Project
+# Titanic EDA Project
 
-## 📌 Overview
+##  Overview
 
 This project performs Exploratory Data Analysis (EDA) on the Titanic dataset using Python.
 
@@ -8,7 +8,7 @@ The script (`eda.py`) loads the dataset, checks missing values, cleans the data,
 
 ---
 
-## 📂 Project Structure
+## Project Structure
 
 ```
 eda-titanic/
@@ -33,48 +33,48 @@ eda-titanic/
 
 ---
 
-## ⚙️ What the Code Does
+## What the Code Does
 
-### 1. Load Data
+###  Load Data
 
 * Reads dataset from `data/titanic.csv`
 
-### 2. Data Inspection
+###  Data Inspection
 
 * Displays first 5 rows
 * Shows dataset info
 * Prints dataset shape
 
-### 3. Missing Value Analysis
+###  Missing Value Analysis
 
 * Calculates missing values
 * Generates heatmap (`missing_values.png`)
 
-### 4. Data Cleaning
+### Data Cleaning
 
 * Fills missing `Age` using median
 * Fills missing `Embarked` using mode
 * Drops `Cabin` column (if exists)
 
-### 5. Univariate Analysis
+###  Univariate Analysis
 
 * Survival count plot → `survival_count.png`
 * Gender distribution → `gender_distribution.png`
 * Age distribution → `age_distribution.png`
 
-### 6. Bivariate Analysis
+###  Bivariate Analysis
 
 * Gender vs Survival → `gender_vs_survival.png`
 * Class vs Survival → `class_vs_survival.png`
 * Age vs Survival → `age_vs_survival.png`
 
-### 7. Correlation Analysis
+###  Correlation Analysis
 
 * Correlation heatmap → `correlation_matrix.png`
 
 ---
 
-## 📊 Sample Outputs
+##  Sample Outputs
 
 ![Survival](images/survival_count.png)
 ![Correlation](images/correlation_matrix.png)
@@ -90,7 +90,7 @@ eda-titanic/
 
 ---
 
-## ▶️ How to Run
+## How to Run
 
 Install dependencies:
 
@@ -106,7 +106,7 @@ python src/eda.py
 
 ---
 
-## 📊 Output Files Generated
+## Output Files Generated
 
 * missing_values.png
 * survival_count.png
@@ -120,7 +120,7 @@ python src/eda.py
 
 ---
 
-## 🛠️ Tools Used
+## Tools Used
 
 * Python
 * Pandas
